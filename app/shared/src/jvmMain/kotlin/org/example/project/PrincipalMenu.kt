@@ -17,7 +17,12 @@ actual fun PrincipalMenu(navController : NavHostController) {
             Card {
                 Text("Es el menu")
             }
-            Button(onClick = { navController})
+            Button(onClick = { navController.navigate("EmptyView") }) {
+                Text("Go to EmptyView")
+            }
+            Button(onClick = { navController.navigate("ShowView") }) {
+                Text("Go to ShowView")
+            }
         }
     }
     AppNavHost(navController = rememberNavController())

@@ -17,7 +17,7 @@ fun App() {
     //(Hecho) 4. Creamos el menuPrincipal como un expect y creamos en cada version (movil, escritorio) sus actuals elegidos en el Mockup
     // 5. Creamos la primera vista, su viewModel y su State.
     // 5.1 Añadimos esta vista-viewmodel-state dentro del navigation y koin
-    // 6. Revisamos que la vista funcione y luego continuamos creando las demas vistas
+    // (Hecho)6. Revisamos que la vista funcione y luego continuamos creando las demas vistas
 
     val navController = rememberNavController()
 
