@@ -5,15 +5,12 @@ import androidx.compose.material3.Card
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.collectAsState
-import androidx.lifecycle.viewmodel.compose.viewModel
-import org.example.project.presentation.states.ShowUiState
-import org.example.project.presentation.viewModels.ShowViewModel
+import org.example.project.presentation.viewModels.ScheduleViewModel
 import org.koin.compose.viewmodel.koinViewModel
-import org.koin.viewmodel.factory.KoinViewModelFactory
 
 @Composable
 fun ShowView(
-    viewModel: ShowViewModel = koinViewModel(),
+    viewModel: ScheduleViewModel = koinViewModel(),
     gotoEmptyView: () -> Unit
     //goToView: (String) -> Unit
 ) {
